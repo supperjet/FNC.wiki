@@ -18,6 +18,10 @@
 ```
 slot 插槽支持title、content、footer
 
+### 对外方法
+```js
+hide, show
+```
 ### 示例
 * 路径： src/examples/baseActionSheet-show.vue
 
